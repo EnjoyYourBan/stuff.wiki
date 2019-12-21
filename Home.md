@@ -5,9 +5,8 @@ Below is the documentation for each thing i've worked on, along with an explanat
 
 # Javascript
 
-## Deck (Cards)
-[Documentation](https://www.youtube.com/watch?v=dQw4w9WgXcQ) |
-[Direct Link](https://github.com/EnjoyYourBan/stuff/blob/master/js/deck.js)
+## [Deck (Cards)](https://github.com/EnjoyYourBan/stuff/blob/master/js/deck.js)
+[Documentation](https://github.com/EnjoyYourBan/stuff/wiki/Deck-(Cards)-%5BJS%5D)
 
 
 
