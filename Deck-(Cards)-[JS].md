@@ -79,10 +79,10 @@ an Int that represents the cards value in the deck.
 
 Example:
 ```js
-const cards = new Deck();
+const cards = require("./cards.js");
 
-cards.getIndex(2) // 0
-cards.getIndex("A") // 12
+cards.getIndex(2); // 0
+cards.getIndex("A"); // 12
 ```
 
 ## Example Usage
