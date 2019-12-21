@@ -10,8 +10,8 @@ returns an array of objects
 ```js
 [
    {suit: "spades", card: "A"},
-   {suit: "clubs", card: "2"},
-   {suit: "diamonds", card: "3"}
+   {suit: "clubs", card: 2},
+   {suit: "diamonds", card: 3}
 ]
 ```
 
