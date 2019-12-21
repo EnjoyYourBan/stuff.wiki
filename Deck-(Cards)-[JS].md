@@ -1,6 +1,6 @@
 # Deck (Cards) **[JS]**
 
-This is a simple Card Deck class. You can obtain a deck using `new`. 
+This is a simple Card Deck constructor class. You can create a deck object using the `new` constructor.
 
 ### Constructor
 **Params**
